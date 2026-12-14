@@ -3,6 +3,7 @@ using MonCollection.Properties;
 using Newtonsoft.Json;
 using Newtonsoft.Json.Linq;
 using PKHeX.Core;
+using PKHeX.Drawing.Misc;
 using PKHeX.WinForms;
 using System;
 using System.Collections.Generic;
@@ -58,6 +59,8 @@ namespace MonCollection
         private const int SWSH_PRIORITY = 4;
         private const int LGPE_PRIORITY = 5;
         private const int BDSP_PRIORITY = 6;
+
+        private EntityContext storedContext = EntityContext.Gen9;
 
         private enum Dexes
         {
@@ -310,7 +313,7 @@ namespace MonCollection
             bool isHome = false;
             if (gv == GameVersion.HOME)
             {
-                gv = GameVersion.VL;
+                gv = GameVersion.ZA;
                 isHome = true;
             }
             else if (gv == GameVersion.GO)
@@ -538,6 +541,7 @@ namespace MonCollection
 
         private void PopulateFields(MonData pk)
         {
+            storedContext = MonDataToPKM(pk).Context;
             legal = new LegalityAnalysis(MonDataToPKM(pk), ver.Personal);
             LegalMoveSource.ReloadMoves(legal);
             foreach (ComboBox mb in moveBoxes)
@@ -1083,6 +1087,10 @@ namespace MonCollection
                     game = "sv";
                     ext = ".png";
                     break;
+                case GameVersion.ZA:
+                    game = "za";
+                    ext = ".png";
+                    break;
                 case GameVersion.HOME:
                     game = "home";
                     ext = ".png";
@@ -1111,29 +1119,45 @@ namespace MonCollection
             }
         }
 
+        private static readonly Brush BrushLegal = new SolidBrush(WinFormsUtil.ColorValid);
+
         private void ValidateMovePaint(object sender, DrawItemEventArgs e)
         {
-            if (e.Index < 0)
+            if (sender is not ComboBox cb || e.Index < 0 || cb.Items[e.Index] is not ComboItem item)
                 return;
 
-            var item = (ComboItem)((ComboBox)sender).Items[e.Index];
-            var valid = LegalMoveSource.Info.CanLearn((ushort)item.Value);
+            var (text, value) = item;
+            var valid = LegalMoveSource.Info.CanLearn((ushort)value);
 
-            var current = (e.State & DrawItemState.Selected) == DrawItemState.Selected;
-            var brush = Draw.Brushes.GetBackground(valid, current);
-            var textColor = Draw.GetText(current);
+            var highlight = (e.State & DrawItemState.Selected) != 0;
+            var brush = highlight ? SystemBrushes.MenuHighlight : (valid ? BrushLegal : SystemBrushes.ControlLightLight);
+            var textColor = highlight && !Application.IsDarkModeEnabled ? SystemColors.HighlightText : SystemColors.ControlText;
 
-            DrawMoveRectangle(e, brush, item.Text, textColor);
+            var type = MoveInfo.GetType((ushort)value, storedContext);
+            var moveTypeIcon = TypeSpriteUtil.GetTypeSpriteIconSmall(type);
+            DrawMoveRectangle(e, brush, text, textColor, moveTypeIcon);
         }
 
 
-        private static void DrawMoveRectangle(DrawItemEventArgs e, Brush brush, string text, Color textColor)
+        private static void DrawMoveRectangle(DrawItemEventArgs e, Brush backBrush, ReadOnlySpan<char> foreText, Color textColor, Bitmap? icon)
         {
-            var rec = new Rectangle(e.Bounds.X - 1, e.Bounds.Y, e.Bounds.Width + 1, e.Bounds.Height + 0); // 1px left
-            e.Graphics.FillRectangle(brush, rec);
+            var g = e.Graphics;
+            var rec = e.Bounds;
+            if (icon is not null)
+            {
+                var dim = rec.Height;
+                g.DrawImage(icon, rec with { Width = dim }); // Left side of the rectangle.
+                rec = rec with { X = rec.X + dim, Width = rec.Width - dim };
+            }
+            else
+            {
+                rec = rec with { X = rec.X + 1, Width = rec.Width - 1 }; // 1px left
+            }
+
+            g.FillRectangle(backBrush, rec);
 
             const TextFormatFlags flags = TextFormatFlags.Left | TextFormatFlags.EndEllipsis | TextFormatFlags.ExpandTabs | TextFormatFlags.SingleLine;
-            TextRenderer.DrawText(e.Graphics, text, e.Font, rec, textColor, flags);
+            TextRenderer.DrawText(g, foreText, e.Font, rec, textColor, flags);
         }
 
         private void LoadDatabase()
@@ -2092,6 +2116,22 @@ namespace MonCollection
                     data.Level >= filterLevels.Item1 &&
                     data.Level <= filterLevels.Item2)
                 {
+                    if (data.movepools != null)
+                    {
+                        /*foreach(var pair in data.movepools)
+                        {
+                            if (pair.Value.moves[0] == 0)
+                            {
+                                mons.Add(data);
+                                PKMIndices.Add(full.IndexOf(data));
+                            }
+                        }*/
+                        /*if (data.movepools.ContainsKey("SWSH"))
+                        {
+                            mons.Add(data);
+                            PKMIndices.Add(full.IndexOf(data));
+                        }*/
+                    }
                     mons.Add(data);
                     PKMIndices.Add(full.IndexOf(data));
                 }

@@ -1,6 +1,6 @@
 ﻿<Project Sdk="Microsoft.NET.Sdk">
   <PropertyGroup>
-    <TargetFramework>net9.0-windows7.0</TargetFramework>
+    <TargetFramework>net10.0-windows7.0</TargetFramework>
     <OutputType>WinExe</OutputType>
     <LangVersion>10</LangVersion>
     <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
@@ -33,6 +33,7 @@
     <None Remove="Resources\img\home\1001.png" />
     <None Remove="Resources\img\home\1011.png" />
     <None Remove="Resources\img\home\1012.png" />
+    <None Remove="Resources\img\home\1016.png" />
     <None Remove="Resources\img\home\1017.png" />
     <None Remove="Resources\img\home\1025.png" />
     <None Remove="Resources\img\home\110.png" />
@@ -59,6 +60,7 @@
     <None Remove="Resources\img\home\201-4.png" />
     <None Remove="Resources\img\home\201-7.png" />
     <None Remove="Resources\img\home\201-9.png" />
+    <None Remove="Resources\img\home\201.png" />
     <None Remove="Resources\img\home\202f.png" />
     <None Remove="Resources\img\home\202m.png" />
     <None Remove="Resources\img\home\215-1f.png" />
@@ -70,8 +72,10 @@
     <None Remove="Resources\img\home\25-7.png" />
     <None Remove="Resources\img\home\254.png" />
     <None Remove="Resources\img\home\255.png" />
+    <None Remove="Resources\img\home\256f.png" />
     <None Remove="Resources\img\home\256m.png" />
     <None Remove="Resources\img\home\257m.png" />
+    <None Remove="Resources\img\home\259.png" />
     <None Remove="Resources\img\home\269f.png" />
     <None Remove="Resources\img\home\274m.png" />
     <None Remove="Resources\img\home\291.png" />
@@ -110,6 +114,7 @@
     <None Remove="Resources\img\home\488.png" />
     <None Remove="Resources\img\home\490.png" />
     <None Remove="Resources\img\home\491.png" />
+    <None Remove="Resources\img\home\496.png" />
     <None Remove="Resources\img\home\499.png" />
     <None Remove="Resources\img\home\502.png" />
     <None Remove="Resources\img\home\503.png" />
@@ -117,6 +122,7 @@
     <None Remove="Resources\img\home\521f.png" />
     <None Remove="Resources\img\home\522.png" />
     <None Remove="Resources\img\home\53-1.png" />
+    <None Remove="Resources\img\home\540.png" />
     <None Remove="Resources\img\home\555.png" />
     <None Remove="Resources\img\home\562.png" />
     <None Remove="Resources\img\home\563.png" />
@@ -152,6 +158,7 @@
     <None Remove="Resources\img\home\669.png" />
     <None Remove="Resources\img\home\670-2.png" />
     <None Remove="Resources\img\home\670-4.png" />
+    <None Remove="Resources\img\home\670.png" />
     <None Remove="Resources\img\home\671-1.png" />
     <None Remove="Resources\img\home\672.png" />
     <None Remove="Resources\img\home\673.png" />
@@ -179,8 +186,11 @@
     <None Remove="Resources\img\home\76-1.png" />
     <None Remove="Resources\img\home\760.png" />
     <None Remove="Resources\img\home\773.png" />
+    <None Remove="Resources\img\home\774-11.png" />
     <None Remove="Resources\img\home\788.png" />
     <None Remove="Resources\img\home\80-2.png" />
+    <None Remove="Resources\img\home\800.png" />
+    <None Remove="Resources\img\home\801.png" />
     <None Remove="Resources\img\home\802.png" />
     <None Remove="Resources\img\home\805.png" />
     <None Remove="Resources\img\home\806.png" />
@@ -194,6 +204,7 @@
     <None Remove="Resources\img\home\84f.png" />
     <None Remove="Resources\img\home\856.png" />
     <None Remove="Resources\img\home\863.png" />
+    <None Remove="Resources\img\home\869-3-0.png" />
     <None Remove="Resources\img\home\869-6-0.png" />
     <None Remove="Resources\img\home\869-8-5.png" />
     <None Remove="Resources\img\home\870.png" />
@@ -220,6 +231,7 @@
     <None Remove="Resources\img\home\917.png" />
     <None Remove="Resources\img\home\918.png" />
     <None Remove="Resources\img\home\919.png" />
+    <None Remove="Resources\img\home\920.png" />
     <None Remove="Resources\img\home\921.png" />
     <None Remove="Resources\img\home\922.png" />
     <None Remove="Resources\img\home\924.png" />
@@ -234,6 +246,7 @@
     <None Remove="Resources\img\home\939.png" />
     <None Remove="Resources\img\home\940.png" />
     <None Remove="Resources\img\home\941.png" />
+    <None Remove="Resources\img\home\942.png" />
     <None Remove="Resources\img\home\943.png" />
     <None Remove="Resources\img\home\944.png" />
     <None Remove="Resources\img\home\945.png" />
@@ -266,17 +279,23 @@
     <None Remove="Resources\img\home\990.png" />
     <None Remove="Resources\img\home\993.png" />
     <None Remove="Resources\img\home\999.png" />
+    <None Remove="Resources\img\home\rare\1002.png" />
+    <None Remove="Resources\img\home\rare\1003.png" />
     <None Remove="Resources\img\home\rare\103-1.png" />
     <None Remove="Resources\img\home\rare\114.png" />
     <None Remove="Resources\img\home\rare\129f.png" />
     <None Remove="Resources\img\home\rare\136.png" />
+    <None Remove="Resources\img\home\rare\146.png" />
     <None Remove="Resources\img\home\rare\168.png" />
+    <None Remove="Resources\img\home\rare\169.png" />
     <None Remove="Resources\img\home\rare\172.png" />
     <None Remove="Resources\img\home\rare\192.png" />
     <None Remove="Resources\img\home\rare\193.png" />
+    <None Remove="Resources\img\home\rare\197.png" />
     <None Remove="Resources\img\home\rare\200.png" />
     <None Remove="Resources\img\home\rare\215m.png" />
     <None Remove="Resources\img\home\rare\241.png" />
+    <None Remove="Resources\img\home\rare\245.png" />
     <None Remove="Resources\img\home\rare\26m.png" />
     <None Remove="Resources\img\home\rare\27.png" />
     <None Remove="Resources\img\home\rare\270.png" />
@@ -284,11 +303,15 @@
     <None Remove="Resources\img\home\rare\28.png" />
     <None Remove="Resources\img\home\rare\280.png" />
     <None Remove="Resources\img\home\rare\293.png" />
+    <None Remove="Resources\img\home\rare\314.png" />
+    <None Remove="Resources\img\home\rare\326.png" />
     <None Remove="Resources\img\home\rare\349.png" />
     <None Remove="Resources\img\home\rare\35.png" />
     <None Remove="Resources\img\home\rare\356.png" />
     <None Remove="Resources\img\home\rare\363.png" />
+    <None Remove="Resources\img\home\rare\371.png" />
     <None Remove="Resources\img\home\rare\384.png" />
+    <None Remove="Resources\img\home\rare\387.png" />
     <None Remove="Resources\img\home\rare\393.png" />
     <None Remove="Resources\img\home\rare\424f.png" />
     <None Remove="Resources\img\home\rare\425.png" />
@@ -296,13 +319,19 @@
     <None Remove="Resources\img\home\rare\433.png" />
     <None Remove="Resources\img\home\rare\454m.png" />
     <None Remove="Resources\img\home\rare\500.png" />
+    <None Remove="Resources\img\home\rare\501.png" />
+    <None Remove="Resources\img\home\rare\524.png" />
     <None Remove="Resources\img\home\rare\556.png" />
+    <None Remove="Resources\img\home\rare\567.png" />
     <None Remove="Resources\img\home\rare\572.png" />
     <None Remove="Resources\img\home\rare\59.png" />
+    <None Remove="Resources\img\home\rare\608.png" />
     <None Remove="Resources\img\home\rare\647.png" />
     <None Remove="Resources\img\home\rare\66.png" />
+    <None Remove="Resources\img\home\rare\703.png" />
     <None Remove="Resources\img\home\rare\717.png" />
     <None Remove="Resources\img\home\rare\736.png" />
+    <None Remove="Resources\img\home\rare\759.png" />
     <None Remove="Resources\img\home\rare\77.png" />
     <None Remove="Resources\img\home\rare\773.png" />
     <None Remove="Resources\img\home\rare\80-2.png" />
@@ -734,6 +763,12 @@
     <None Remove="Resources\img\swsh\75.gif" />
     <None Remove="Resources\img\swsh\773.gif" />
     <None Remove="Resources\img\swsh\rare\736.gif" />
+    <None Remove="Resources\img\za\15.png" />
+    <None Remove="Resources\img\za\154m.png" />
+    <None Remove="Resources\img\za\214m.png" />
+    <None Remove="Resources\img\za\302.png" />
+    <None Remove="Resources\img\za\668f.png" />
+    <None Remove="Resources\img\za\689.png" />
   </ItemGroup>
   <ItemGroup>
     <Content Include="Corviknight.ico" />
@@ -11154,6 +11189,9 @@
     <Content Include="Resources\img\home\1012.png">
       <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
     </Content>
+    <Content Include="Resources\img\home\1016.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
     <Content Include="Resources\img\home\1017.png">
       <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
     </Content>
@@ -11511,6 +11549,9 @@
     <Content Include="Resources\img\home\201-9.png">
       <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
     </Content>
+    <Content Include="Resources\img\home\201.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
     <Content Include="Resources\img\home\202f.png">
       <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
     </Content>
@@ -11706,6 +11747,9 @@
     <Content Include="Resources\img\home\255.png">
       <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
     </Content>
+    <Content Include="Resources\img\home\256f.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
     <Content Include="Resources\img\home\256m.png">
       <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
     </Content>
@@ -11713,6 +11757,9 @@
       <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
     </Content>
     <Content Include="Resources\img\home\258.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\img\home\259.png">
       <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
     </Content>
     <Content Include="Resources\img\home\25f.png">
@@ -12354,6 +12401,9 @@
     <Content Include="Resources\img\home\494.png">
       <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
     </Content>
+    <Content Include="Resources\img\home\496.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
     <Content Include="Resources\img\home\497.png">
       <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
     </Content>
@@ -12466,6 +12516,9 @@
       <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
     </Content>
     <Content Include="Resources\img\home\539.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\img\home\540.png">
       <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
     </Content>
     <Content Include="Resources\img\home\541.png">
@@ -14367,6 +14420,9 @@
     <Content Include="Resources\img\home\670-4.png">
       <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
     </Content>
+    <Content Include="Resources\img\home\670.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
     <Content Include="Resources\img\home\671-1.png">
       <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
     </Content>
@@ -14748,6 +14804,9 @@
     <Content Include="Resources\img\home\773.png">
       <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
     </Content>
+    <Content Include="Resources\img\home\774-11.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
     <Content Include="Resources\img\home\775.png">
       <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
     </Content>
@@ -14830,6 +14889,12 @@
       <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
     </Content>
     <Content Include="Resources\img\home\80.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\img\home\800.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\img\home\801.png">
       <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
     </Content>
     <Content Include="Resources\img\home\802.png">
@@ -15060,6 +15125,9 @@
     <Content Include="Resources\img\home\868.png">
       <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
     </Content>
+    <Content Include="Resources\img\home\869-3-0.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
     <Content Include="Resources\img\home\869-6-0.png">
       <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
     </Content>
@@ -15246,6 +15314,9 @@
     <Content Include="Resources\img\home\92.png">
       <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
     </Content>
+    <Content Include="Resources\img\home\920.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
     <Content Include="Resources\img\home\921.png">
       <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
     </Content>
@@ -15292,6 +15363,9 @@
       <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
     </Content>
     <Content Include="Resources\img\home\941.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\img\home\942.png">
       <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
     </Content>
     <Content Include="Resources\img\home\943.png">
@@ -15408,6 +15482,12 @@
     <Content Include="Resources\img\home\999.png">
       <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
     </Content>
+    <Content Include="Resources\img\home\rare\1002.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\img\home\rare\1003.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
     <Content Include="Resources\img\home\rare\103-1.png">
       <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
     </Content>
@@ -15441,7 +15521,13 @@
     <Content Include="Resources\img\home\rare\142.png">
       <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
     </Content>
+    <Content Include="Resources\img\home\rare\146.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
     <Content Include="Resources\img\home\rare\168.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\img\home\rare\169.png">
       <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
     </Content>
     <Content Include="Resources\img\home\rare\172.png">
@@ -15451,6 +15537,9 @@
       <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
     </Content>
     <Content Include="Resources\img\home\rare\193.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\img\home\rare\197.png">
       <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
     </Content>
     <Content Include="Resources\img\home\rare\200.png">
@@ -15472,6 +15561,9 @@
       <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
     </Content>
     <Content Include="Resources\img\home\rare\243.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\img\home\rare\245.png">
       <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
     </Content>
     <Content Include="Resources\img\home\rare\251.png">
@@ -15498,10 +15590,16 @@
     <Content Include="Resources\img\home\rare\293.png">
       <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
     </Content>
+    <Content Include="Resources\img\home\rare\314.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
     <Content Include="Resources\img\home\rare\315f.png">
       <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
     </Content>
     <Content Include="Resources\img\home\rare\321.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\img\home\rare\326.png">
       <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
     </Content>
     <Content Include="Resources\img\home\rare\328.png">
@@ -15534,6 +15632,9 @@
     <Content Include="Resources\img\home\rare\363.png">
       <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
     </Content>
+    <Content Include="Resources\img\home\rare\371.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
     <Content Include="Resources\img\home\rare\382.png">
       <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
     </Content>
@@ -15541,6 +15642,9 @@
       <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
     </Content>
     <Content Include="Resources\img\home\rare\384.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\img\home\rare\387.png">
       <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
     </Content>
     <Content Include="Resources\img\home\rare\388.png">
@@ -15594,10 +15698,19 @@
     <Content Include="Resources\img\home\rare\500.png">
       <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
     </Content>
+    <Content Include="Resources\img\home\rare\501.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\img\home\rare\524.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
     <Content Include="Resources\img\home\rare\527.png">
       <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
     </Content>
     <Content Include="Resources\img\home\rare\556.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\img\home\rare\567.png">
       <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
     </Content>
     <Content Include="Resources\img\home\rare\572.png">
@@ -15609,6 +15722,9 @@
     <Content Include="Resources\img\home\rare\59.png">
       <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
     </Content>
+    <Content Include="Resources\img\home\rare\608.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
     <Content Include="Resources\img\home\rare\647.png">
       <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
     </Content>
@@ -15618,10 +15734,16 @@
     <Content Include="Resources\img\home\rare\661.png">
       <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
     </Content>
+    <Content Include="Resources\img\home\rare\703.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
     <Content Include="Resources\img\home\rare\717.png">
       <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
     </Content>
     <Content Include="Resources\img\home\rare\736.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\img\home\rare\759.png">
       <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
     </Content>
     <Content Include="Resources\img\home\rare\761.png">
@@ -31082,6 +31204,24 @@
     <Content Include="Resources\img\home\665.png">
       <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
     </Content>
+    <Content Include="Resources\img\za\15.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\img\za\154m.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\img\za\214m.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\img\za\302.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\img\za\668f.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\img\za\689.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
   </ItemGroup>
   <ItemGroup>
     <ProjectReference Include="..\PKHex\PKHeX.Core\PKHeX.Core.csproj" />
@@ -31090,13 +31230,13 @@
   <ItemGroup>
     <PackageReference Include="Microsoft.CSharp" Version="4.7.0" />
     <PackageReference Include="Microsoft.VisualBasic" Version="10.3.0" />
-    <PackageReference Include="Newtonsoft.Json" Version="13.0.3" />
+    <PackageReference Include="Newtonsoft.Json" Version="13.0.4" />
     <PackageReference Include="System.Data.DataSetExtensions" Version="4.5.0" />
-    <PackageReference Include="System.Memory" Version="4.5.5" />
+    <PackageReference Include="System.Memory" Version="4.6.3" />
     <PackageReference Include="Microsoft.DotNet.UpgradeAssistant.Extensions.Default.Analyzers" Version="0.4.421302">
       <PrivateAssets>all</PrivateAssets>
     </PackageReference>
-    <PackageReference Include="Microsoft.Windows.Compatibility" Version="8.0.0" />
+    <PackageReference Include="Microsoft.Windows.Compatibility" Version="10.0.5" />
   </ItemGroup>
   <ItemGroup>
     <Content Include="Resources\img\icons\592m.png">

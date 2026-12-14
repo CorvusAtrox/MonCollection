@@ -110,6 +110,9 @@ namespace MonCollection
                     case "SV":
                         gv = GameVersion.VL;
                         break;
+                    case "LZA":
+                        gv = GameVersion.ZA;
+                        break;
                 }
 
                 relearn = new List<ushort>();
@@ -134,6 +137,9 @@ namespace MonCollection
                         case GameVersion.VL:
                             pkmn = new PK9();
                             break;
+                        case GameVersion.ZA:
+                            pkmn = new PA9();
+                            break;
                     }
 
                     pkmn.Species = mon.Species;
@@ -148,11 +154,6 @@ namespace MonCollection
                     var learn = ls.GetLearnset(mon.Species, mon.AltForm);
                     var mv = learn.GetAllMoves();
 
-                    if (gv == GameVersion.VL)
-                    {
-
-                    }
-
                     if (movepools[comboBoxCategory.Text].special != null)
                     {
                         foreach (ushort s in movepools[comboBoxCategory.Text].special)
@@ -166,7 +167,7 @@ namespace MonCollection
 
                     foreach (var m in mv)
                     {
-                        if ((learn.TryGetLevelLearnMove(m, out var learnLevel) && mon.Level < learnLevel) && !relearn.Contains(m) && !movepools[comboBoxCategory.Text].moves.Contains(m))
+                        if ((learn.TryGetLevelLearnMove(m, out var learnLevel) && mon.Level >= learnLevel) && !relearn.Contains(m) && !movepools[comboBoxCategory.Text].moves.Contains(m))
                         {
                             relearn.Add(m);
                         }
